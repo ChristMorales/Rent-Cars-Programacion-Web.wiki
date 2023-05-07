@@ -1,0 +1,3 @@
+
+
+Nos reunimos de forma virtual, pusimos en común conceptos e ideas acerca del proyecto. Rent-cars tiene una pagina web desde la cual se visualizan los servicios disponibles, definiremos los roles de equipo y el repositorio a utilizar, revisaremos documentación IEEE830, revisaremos la estructura web Semántica, responsive (RWD), definiremos requerimientos para el nuevo módulo a desarrollar e-commerce (colocarlos en el Product Backlog del Project), plantearemos Historias de Usuarios y Tareas dependientes de las US para incorporarlas en el repositorio remoto GitHub. (Issues y Milestones), definiremos tareas dentro de las Historias de Usuario (GITHUB) dentro de los proximos 7 dias.
