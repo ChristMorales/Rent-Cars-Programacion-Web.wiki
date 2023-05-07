@@ -1,0 +1,3 @@
+
+
+Nos reunimos virtualmente, dividimos tareas de acuerdo a la disponibilidad de cada participante, debemos convertir los archivos .html del proyecto previo, en una SPA en Angular creando módulos y con sus components correspondientes e incorporar la navegabilidad de la aplicación mediante Routing con Angular. Con respecto al Backend debemos subir en la carpeta documentación las tablas actualizadas de la base de datos: DER, Diseño Lógico, Físico y Diagrama de Clases y Casos de Uso. Actualizaremos el documento IEEE830 y en la sección WIKI reflejaremos los avances individuales y de equipo en relación a Scrum.
