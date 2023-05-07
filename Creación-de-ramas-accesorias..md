@@ -1,1 +1,1 @@
-Como bien sugiere la premisa, hemos decidido crear ramas accesorias para no trabajar directamente en la main, las mismas son: DevelopFront, FEATURE-BACKEND y featureSpa. Las mismas serán mergeadas al main al cierre de cada sprint.
+Como bien sugiere la premisa, hemos decidido crear ramas accesorias para no trabajar directamente en la main, las mismas son: DEVELOP, FEATURE-BACKEND y featureSpa. Las mismas serán mergeadas al main al cierre de cada sprint.
