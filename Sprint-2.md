@@ -1,0 +1,4 @@
+Nos reunimos de manera remota y dejamos en claro las consignas para el Sprint 2. Debemos construir un frontend dinámico y para ello podemos crear servicios que consuman un API Rest de prueba para realizar las peticiones http utilizando el servicio de HttpClient. Necesitamos inyectar a los componentes los correspondientes servicios a fin de que los mismos puedan acceder a los datos y mostrarlos en pantalla incluyendo el enlace de datos (Data binding). También debemos incorporar la programación reactiva (asincrónica) mediante observables para la comunicación entre servicios y componentes. Por el lado del backend necesitamos establecer el modelo de base de datos del primer sprint en Django usando clases, establecer el sistema de usuarios en Django-Admin (registro, login y roles) y crear un ABM de productos/servicios utilizando el panel de control de Django.
+
+
+ 
