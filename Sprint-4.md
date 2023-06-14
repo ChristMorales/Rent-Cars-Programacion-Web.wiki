@@ -1,0 +1,3 @@
+En esta oportunidad necesitamos tener el front y back integrado, el tablero de control para usuarios donde se pueda mostrar el catálogo (minimo 3 productos) y donde se pueda realizar la selección y compra simulando el pago con una API MercadoPago o similar y el tablero de control administrador donde se encuentre el CRUD básico funcional de producto y cliente. También debemos actualizar la documentación IEEE830, el tablero Kanban y la Wiki y tener todo el proyecto actualizado en Github como respaldo. Por último debemos realizar un demo final en video con la participación de todo el equipo describiendo las funcionalidades del proyecto. Como opción podemos tener el sitio publicado en un servidor. 
+
+ 
